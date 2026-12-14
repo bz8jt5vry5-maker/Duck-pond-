@@ -1,0 +1,22 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#2b3a67;font-family:"Courier New",monospace;font-weight:bold;touch-action:manipulation;overscroll-behavior:none}
+#c{position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated;touch-action:none}
+#top{position:fixed;top:0;left:0;right:0;padding:calc(env(safe-area-inset-top) + 8px) 8px 8px;display:flex;gap:6px;z-index:5}
+.st{flex:1;background:#fff8dc;border:3px solid #5a3a1a;box-shadow:0 3px 0 #5a3a1a;padding:4px;text-align:center;color:#5a3a1a;min-width:0}
+.st b{display:block;font-size:15px}.st small{font-size:10px}
+button{font:inherit;cursor:pointer}
+#gear{background:#ffd23f;border:3px solid #5a3a1a;box-shadow:0 3px 0 #5a3a1a;color:#5a3a1a;width:48px;font-size:11px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;padding:6px 6px calc(env(safe-area-inset-bottom) + 6px);gap:6px;background:#5a3a1a;z-index:6}
+nav button{flex:1;padding:12px 0;background:#fff8dc;border:3px solid #2e1d0b;color:#5a3a1a;font-size:12px}
+nav .on{background:#ffd23f}
+#panel{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 68px);bottom:calc(env(safe-area-inset-bottom) + 66px);background:rgba(30,40,80,.93);overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px;z-index:4;color:#fff8dc;touch-action:pan-y}
+.hide{display:none!important}
+.card{background:#fff8dc;color:#5a3a1a;border:3px solid #5a3a1a;margin-bottom:10px;padding:8px;display:flex;gap:8px;align-items:center}
+.card .i{flex:1;font-size:12px;min-width:0}.card img{width:48px;height:48px;image-rendering:pixelated}
+.card button,#mb button{background:#5fb85a;border:3px solid #2e5d2a;color:#fff;padding:9px 10px;font-size:12px}
+button:disabled{background:#999!important;border-color:#666!important}
+h3{margin:10px 0 6px;font-size:14px;color:#ffd23f}
+.bar{height:8px;background:#ccc;margin-top:4px}.bar i{display:block;height:100%;background:#ffa31f}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9;display:flex;align-items:center;justify-content:center;padding:20px}
+#mb{background:#fff8dc;border:4px solid #5a3a1a;padding:16px;color:#5a3a1a;text-align:center;max-width:320px;width:100%}
+#mb h2{margin:0 0 8px;font-size:18px}#mb button{margin:5px 3px}
